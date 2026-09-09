@@ -11,7 +11,7 @@ export async function GET(req) {
 
     return NextResponse.json({ brands });
   } catch (error) {
-    console.error("Error fetching public brands:", error);
-    return NextResponse.json({ detail: "Internal Server Error" }, { status: 500 });
+    console.error("Error fetching public brands:", error.message);
+    return NextResponse.json({ brands: [] });
   }
 }

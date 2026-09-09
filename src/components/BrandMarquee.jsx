@@ -23,17 +23,14 @@ export function MarketplaceStrip() {
           return (
             <div 
               key={i} 
-              className="group flex items-center gap-4 mx-12 cursor-pointer"
+              className="flex items-center mx-12 cursor-pointer"
             >
               <img 
                 src={m.logo} 
                 alt={m.name} 
-                className={`${heightClass} w-auto object-contain filter grayscale brightness-[2.2] contrast-[0.85] opacity-60 group-hover:grayscale-0 group-hover:brightness-100 group-hover:contrast-100 group-hover:opacity-100 transition duration-300`} 
+                className={`${heightClass} w-auto object-contain transition duration-300`} 
                 style={{ maxWidth: 120 }} 
               />
-              <span className="hidden md:inline mono text-xs tracking-[0.18em] uppercase text-zinc-500 group-hover:text-white transition duration-300">
-                {m.name}
-              </span>
             </div>
           );
         })}

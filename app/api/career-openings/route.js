@@ -11,7 +11,7 @@ export async function GET() {
 
     return NextResponse.json({ openings });
   } catch (error) {
-    console.error("Error fetching career openings:", error);
-    return NextResponse.json({ detail: "Internal Server Error" }, { status: 500 });
+    console.error("Error fetching career openings:", error.message);
+    return NextResponse.json({ openings: [] });
   }
 }

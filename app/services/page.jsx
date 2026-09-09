@@ -1,9 +1,8 @@
 "use client";
 import { useAudit } from '../AuditContext';
 import { useParams } from 'next/navigation';
-import Link from 'next/link';
 import {
-  ArrowRight, ArrowUpRight, CheckCircle2,
+  ArrowRight, CheckCircle2,
   Rocket, Megaphone, Search, Star, LayoutDashboard, Palette,
 } from "lucide-react";
 import { SERVICES } from "../../src/data";
@@ -45,14 +44,13 @@ export default function ServicesList({ params }) {
                 {items.map((s) => {
                   const Ic = SERVICE_ICONS[s.iconName] || Rocket;
                   return (
-                    <Link href={`/services/${s.slug}`} key={s.slug} className="tmp-card flex flex-col" data-testid={`service-${s.slug}`}>
+                    <div key={s.slug} className="tmp-card flex flex-col" data-testid={`service-${s.slug}`}>
                       <div className="w-11 h-11 grid place-items-center rounded-xl bg-[#FF5A1F]/12 text-[#FF5A1F] border border-[#FF5A1F]/20 mb-4">
                         <Ic size={20} />
                       </div>
                       <p className="text-2xl font-medium tracking-tight text-white">{s.name}</p>
                       <p className="mt-3 text-zinc-400">{s.short}</p>
-                      <span className="mt-6 inline-flex items-center gap-1 text-sm text-[#FF5A1F] link-underline">Learn more <ArrowUpRight size={14} /></span>
-                    </Link>
+                    </div>
                   );
                 })}
               </div>

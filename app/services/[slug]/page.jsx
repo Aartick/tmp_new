@@ -60,14 +60,14 @@ export default function ServiceDetail({ params }) {
             {others.map((s) => {
               const OIc = SERVICE_ICONS[s.iconName] || Rocket;
               return (
-                <Link href={`/services/${s.slug}`} key={s.slug} className="tmp-card flex flex-col">
+                <div key={s.slug} className="tmp-card flex flex-col">
                   <div className="flex items-center justify-between mb-4">
                     <div className="w-10 h-10 grid place-items-center rounded-lg bg-[#FF5A1F]/12 text-[#FF5A1F]"><OIc size={18} /></div>
                     <span className={`pillar-tag ${pillarClass(s.pillar)}`}>{s.pillar}</span>
                   </div>
                   <p className="text-xl font-medium tracking-tight text-white">{s.name}</p>
                   <p className="mt-2 text-sm text-zinc-400">{s.short}</p>
-                </Link>
+                </div>
               );
             })}
           </div>

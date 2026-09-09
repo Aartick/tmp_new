@@ -142,7 +142,7 @@ export default function Home() {
               <h2 className="mt-3 text-4xl lg:text-5xl font-medium tracking-[-0.03em] leading-[1.05] text-white">
                 How we can help you <span className="italic font-normal text-[#FF5A1F]">grow.</span>
               </h2>
-              <p className="mt-4 text-lg text-zinc-400">Click any service to see deliverables, platforms, and proof.</p>
+              <p className="mt-4 text-lg text-zinc-400">A performance-driven ecosystem designed to increase visibility, conversions, and revenue.</p>
             </div>
             <Link href="/services" className="link-underline text-sm font-medium text-zinc-300">All Services →</Link>
           </div>
@@ -150,7 +150,7 @@ export default function Home() {
             {SERVICES.map((s, i) => {
               const Ic = SERVICE_ICONS[s.iconName] || Rocket;
               return (
-                <Link href={`/services/${s.slug}`} key={s.slug} className="tmp-card flex flex-col" data-testid={`service-card-${s.slug}`}>
+                <div key={s.slug} className="tmp-card flex flex-col" data-testid={`service-card-${s.slug}`}>
                   <div className="flex items-center justify-between mb-4">
                     <div className="w-11 h-11 grid place-items-center rounded-xl bg-[#FF5A1F]/12 text-[#FF5A1F] border border-[#FF5A1F]/20">
                       <Ic size={20} />
@@ -160,8 +160,7 @@ export default function Home() {
                   <span className={`pillar-tag ${pillarClass(s.pillar)} self-start`}>{s.pillar}</span>
                   <p className="mt-4 text-xl font-medium tracking-tight text-white">{s.name}</p>
                   <p className="mt-2 text-sm text-zinc-400 flex-1">{s.short}</p>
-                  <span className="mt-5 inline-flex items-center gap-1 text-sm text-[#FF5A1F] link-underline">Learn more <ArrowUpRight size={13} /></span>
-                </Link>
+                </div>
               );
             })}
           </div>

@@ -35,8 +35,8 @@ export default function Navbar({ onAuditClick }) {
     >
       <div className="container-tmp flex items-center justify-between h-16 lg:h-20">
         <Link href="/" className="flex items-center gap-2.5 group" data-testid="logo-link">
-          <div className="w-9 h-9 rounded-lg bg-white grid place-items-center group-hover:scale-105 transition">
-            <img src={SITE.logoUrl} alt="TMP" className="h-6 w-auto" />
+          <div className="w-14 h-14 lg:w-16 lg:h-16 rounded-2xl bg-black border border-zinc-800 grid place-items-center group-hover:scale-105 transition overflow-hidden p-0.5">
+            <img src={SITE.logoUrl} alt="TMP" className="h-full w-full object-contain rounded-xl" />
           </div>
           <span className="hidden md:inline mono text-[11px] tracking-[0.22em] uppercase text-zinc-400">
             The Marketplace Peeps

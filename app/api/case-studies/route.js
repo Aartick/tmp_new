@@ -11,7 +11,7 @@ export async function GET() {
 
     return NextResponse.json({ caseStudies: studies });
   } catch (error) {
-    console.error("Error fetching public case studies:", error);
-    return NextResponse.json({ detail: "Internal Server Error" }, { status: 500 });
+    console.error("Error fetching public case studies:", error.message);
+    return NextResponse.json({ caseStudies: [] });
   }
 }

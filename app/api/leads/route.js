@@ -13,10 +13,13 @@ export async function POST(req) {
       source: body.source || "audit",
     };
 
-    const db = await getDb();
-    await db.collection("leads").insertOne(doc);
+    try {
+      const db = await getDb();
+      await db.collection("leads").insertOne(doc);
+    } catch (dbError) {
+      console.warn("DB insert skipped (DB offline or MONGO_URL not set):", dbError.message);
+    }
 
-    // Remove _id for the response if needed, but we can just return id
     console.log(`New lead [${doc.source}]: ${doc.email} – ${doc.name}`);
 
     // Send email notification via Mailtrap SMTP

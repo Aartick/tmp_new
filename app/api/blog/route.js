@@ -12,7 +12,7 @@ export async function GET() {
 
     return NextResponse.json({ posts });
   } catch (error) {
-    console.error("Error fetching public blogs:", error);
-    return NextResponse.json({ detail: "Internal Server Error" }, { status: 500 });
+    console.error("Error fetching public blogs:", error.message);
+    return NextResponse.json({ posts: [] });
   }
 }

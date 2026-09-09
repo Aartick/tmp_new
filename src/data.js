@@ -12,7 +12,7 @@ export const SITE = {
     youtube: "https://www.youtube.com/@TheMarketplacePeeps",
     facebook: "https://www.facebook.com/profile.php?id=61562813067812",
   },
-  logoUrl: "https://customer-assets.emergentagent.com/job_8e7aafda-606c-40a0-bfd6-6e1d65c637dd/artifacts/t79bqqsv_TMP%20Logo%20Black.png",
+  logoUrl: "/TMP Logo Black-01 copy.jpg",
 };
 
 export const MARKETPLACES = [
