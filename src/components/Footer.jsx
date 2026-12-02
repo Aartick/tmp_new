@@ -1,6 +1,6 @@
 "use client";
 import Link from 'next/link';
-import { Instagram, Youtube, Facebook, AtSign, Linkedin, ArrowUpRight, Mail } from "lucide-react";
+import { Instagram, Youtube, Facebook, AtSign, Linkedin, ArrowUpRight, Mail, Phone } from "lucide-react";
 import { SITE, MARKETPLACES } from "../data";
 
 export default function Footer() {
@@ -60,7 +60,10 @@ export default function Footer() {
 
           <div className="lg:col-span-4">
             <p className="tmp-label">Get in touch</p>
-            <a href={`mailto:${SITE.email}`} className="block mt-4 text-white text-lg hover:text-[#FF5A1F] inline-flex items-center gap-2"><Mail size={14} /> {SITE.email}</a>
+            <div className="mt-4 flex flex-col gap-2.5">
+              <a href={`mailto:${SITE.email}`} className="text-white text-lg hover:text-[#FF5A1F] inline-flex items-center gap-2"><Mail size={14} /> {SITE.email}</a>
+              <a href={`tel:${SITE.phone}`} className="text-white text-lg hover:text-[#FF5A1F] inline-flex items-center gap-2"><Phone size={14} /> {SITE.phone}</a>
+            </div>
             <div className="mt-6 flex flex-wrap gap-3">
               {[
                 { href: SITE.socials.instagram, Icon: Instagram, tid: "social-instagram" },

@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import axios from "axios";
-import { ArrowRight, CheckCircle2, Mail, MapPin, Linkedin, Instagram, Youtube, Facebook, AtSign, Sparkles } from "lucide-react";
+import { ArrowRight, CheckCircle2, Mail, Phone, MapPin, Linkedin, Instagram, Youtube, Facebook, AtSign, Sparkles } from "lucide-react";
 import { SITE } from "../../src/data";
 
 const API = `/api`;
@@ -38,6 +38,10 @@ export default function Contact() {
               <div className="flex items-start gap-3">
                 <Mail size={18} className="mt-1 text-[#FF5A1F]" />
                 <div><p className="mono text-xs tracking-[0.18em] uppercase text-zinc-500">Email</p><a href={`mailto:${SITE.email}`} className="font-medium text-white hover:text-[#FF5A1F]">{SITE.email}</a></div>
+              </div>
+              <div className="flex items-start gap-3">
+                <Phone size={18} className="mt-1 text-[#FF5A1F]" />
+                <div><p className="mono text-xs tracking-[0.18em] uppercase text-zinc-500">Phone</p><a href={`tel:${SITE.phone}`} className="font-medium text-white hover:text-[#FF5A1F]">{SITE.phone}</a></div>
               </div>
               <div className="flex items-start gap-3">
                 <MapPin size={18} className="mt-1 text-[#FF5A1F]" />

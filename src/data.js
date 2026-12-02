@@ -5,7 +5,7 @@ export const SITE = {
   tagline: "Not Just Management. Marketplace Domination.",
   subTagline: "Where Marketplace Strategy Meets Performance.",
   email: "admin@themarketplacepeeps.com",
-  phone: "+91-XXXXXXXXXX",
+  phone: "8208736481",
   socials: {
     instagram: "https://www.instagram.com/themarketplacepeeps/",
     threads: "https://www.threads.com/@themarketplacepeeps",
