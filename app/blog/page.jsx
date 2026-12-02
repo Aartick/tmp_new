@@ -39,7 +39,7 @@ export default async function BlogList() {
       <section className="pb-24 border-t border-[#1a1a1a] pt-16">
         <div className="container-tmp">
           {posts.length === 0 ? (
-            <p className="text-zinc-500 text-center py-10">No articles published yet. Check back soon!</p>
+            <p className="text-zinc-500 text-center py-10">No articles published yet.</p>
           ) : (
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {posts.map(p => (

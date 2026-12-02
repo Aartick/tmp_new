@@ -38,7 +38,7 @@ export default function Navbar({ onAuditClick }) {
           <div className="w-14 h-14 lg:w-16 lg:h-16 rounded-2xl bg-black border border-zinc-800 grid place-items-center group-hover:scale-105 transition overflow-hidden p-0.5">
             <img src={SITE.logoUrl} alt="TMP" className="h-full w-full object-contain rounded-xl" />
           </div>
-          <span className="hidden md:inline mono text-[11px] tracking-[0.22em] uppercase text-zinc-400">
+          <span className="mono text-[10px] sm:text-[11px] tracking-[0.16em] sm:tracking-[0.22em] uppercase text-zinc-400">
             The Marketplace Peeps
           </span>
         </Link>

@@ -48,6 +48,7 @@ export default function Footer() {
             <p className="tmp-label">Explore</p>
             <ul className="mt-4 space-y-2.5 text-zinc-300">
               <li><Link className="hover:text-[#FF5A1F]" href="/services">Services</Link></li>
+              <li><Link className="hover:text-[#FF5A1F]" href="/tmp-task-desk">TMP Task Desk</Link></li>
               <li><Link className="hover:text-[#FF5A1F]" href="/case-studies">Case Studies</Link></li>
               <li><Link className="hover:text-[#FF5A1F]" href="/about">About</Link></li>
               <li><Link className="hover:text-[#FF5A1F]" href="/blog">Blog</Link></li>
@@ -78,9 +79,20 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-16 pt-8 border-t border-[#1a1a1a] flex flex-col md:flex-row justify-between gap-3 text-xs text-zinc-500">
+        <div className="mt-16 pt-8 border-t border-[#1a1a1a] flex flex-col md:flex-row justify-between items-start md:items-center gap-3 text-xs text-zinc-500">
           <p>© {new Date().getFullYear()} The Marketplace Peeps. Built to scale marketplace revenue.</p>
-          <p className="mono">v2.0 · MARKETPLACE DOMINATION</p>
+          <div className="flex flex-wrap items-center gap-6">
+            <a
+              href="https://tasks.themarketplacepeeps.com/privacy"
+              target="_blank"
+              rel="noreferrer"
+              className="text-zinc-400 hover:text-[#FF5A1F] transition"
+              data-testid="footer-privacy-policy"
+            >
+              Privacy Policy
+            </a>
+            <p className="mono">v2.0 · MARKETPLACE DOMINATION</p>
+          </div>
         </div>
       </div>
     </footer>

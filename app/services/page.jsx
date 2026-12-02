@@ -1,9 +1,10 @@
 "use client";
+import Link from 'next/link';
 import { useAudit } from '../AuditContext';
 import { useParams } from 'next/navigation';
 import {
   ArrowRight, CheckCircle2,
-  Rocket, Megaphone, Search, Star, LayoutDashboard, Palette,
+  Rocket, Megaphone, Search, Star, LayoutDashboard, Palette, ShieldCheck,
 } from "lucide-react";
 import { SERVICES } from "../../src/data";
 
@@ -58,6 +59,30 @@ export default function ServicesList({ params }) {
           </section>
         );
       })}
+
+      {/* TMP Task Desk */}
+      <section id="tmp-task-desk" className="py-20 border-t border-[#1a1a1a]" data-testid="tmp-task-desk-section">
+        <div className="container-tmp">
+          <div className="tmp-card p-8 lg:p-12 border-[#FF5A1F]/25">
+            <div className="flex items-center gap-3 mb-4">
+              <div className="w-11 h-11 grid place-items-center rounded-xl bg-[#FF5A1F]/12 text-[#FF5A1F] border border-[#FF5A1F]/20">
+                <ShieldCheck size={20} />
+              </div>
+              <p className="tmp-label">In-House Reporting Tool</p>
+            </div>
+            <h2 className="text-3xl lg:text-4xl font-medium tracking-[-0.03em] text-white">TMP Task Desk</h2>
+            <p className="mt-4 text-zinc-300 text-base lg:text-lg leading-relaxed max-w-4xl">
+              TMP Task Desk is The Marketplace Peeps' in-house reporting tool for the brands we manage. With each brand's permission, it reads their Amazon sales, traffic and advertising figures and shows them against monthly targets, so our team can spot problems early and plan the next steps. Access is read-only: the tool never changes listings, prices or orders, and does not collect shopper personal information.
+            </p>
+            <p className="mt-5 text-white font-medium">
+              Pricing: included in our account management services at no extra cost. Our services are quote-based.{" "}
+              <Link href="/contact" className="text-[#FF5A1F] hover:underline">
+                Contact us for a proposal.
+              </Link>
+            </p>
+          </div>
+        </div>
+      </section>
 
       {/* Process */}
       <section className="py-20 border-t border-[#1a1a1a]">
