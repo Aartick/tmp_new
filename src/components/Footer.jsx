@@ -54,6 +54,7 @@ export default function Footer() {
               <li><Link className="hover:text-[#FF5A1F]" href="/blog">Blog</Link></li>
               <li><Link className="hover:text-[#FF5A1F]" href="/careers">Careers</Link></li>
               <li><Link className="hover:text-[#FF5A1F]" href="/contact">Contact</Link></li>
+              <li><a className="hover:text-[#FF5A1F]" href="https://tasks.themarketplacepeeps.com/privacy" target="_blank" rel="noreferrer">Privacy Policy</a></li>
             </ul>
           </div>
 
